@@ -1,6 +1,6 @@
 cask "hypermac" do
-  version "1.6.6,hypermac-1.6-dea5021-20261209T001027Z-macos-arm64"
-  sha256 "7e5eb55c24b218399c10468ee0a851e155285b3350e249de9dbf101a3c8940eb"
+  version "1.6.7,hypermac-1.6-114f158-20261216T023410Z-macos-arm64"
+  sha256 "d39b82f8b2ed1369a7d824b605c805e0ed29c71f4a7b3d67ac2631a3998ed4e6"
 
   url "https://github.com/keelos-dev/hyperMAC/releases/download/#{version.csv.second}/#{version.csv.second}.dmg"
   name "hyperMAC"
